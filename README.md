@@ -22,4 +22,4 @@
 ### 1. Клонировать репозиторий
 ```bash
 git clone https://github.com/mede1en/CW_5.git
-cd CW_5
+cd CW_5# Control_work.5
